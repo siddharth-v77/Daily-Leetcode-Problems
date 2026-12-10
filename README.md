@@ -142,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0973-k-closest-points-to-origin](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0973-k-closest-points-to-origin) |
 | [0994-rotting-oranges](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/1046-last-stone-weight) |
+| [2596-check-knight-tour-configuration](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2596-check-knight-tour-configuration) |
 | [2965-find-missing-and-repeated-values](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Sorting
 |  |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0417-pacific-atlantic-water-flow](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
 | [0695-max-area-of-island](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0994-rotting-oranges) |
+| [2596-check-knight-tour-configuration](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2596-check-knight-tour-configuration) |
 | [2965-find-missing-and-repeated-values](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Two Pointers
 |  |
@@ -419,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0684-redundant-connection](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0684-redundant-connection) |
 | [0695-max-area-of-island](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0695-max-area-of-island) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2596-check-knight-tour-configuration](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2596-check-knight-tour-configuration) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -441,6 +444,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0695-max-area-of-island](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0695-max-area-of-island) |
 | [0994-rotting-oranges](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0994-rotting-oranges) |
 | [1448-count-good-nodes-in-binary-tree](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/1448-count-good-nodes-in-binary-tree) |
+| [2596-check-knight-tour-configuration](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Tree
 |  |
 | ------- |
@@ -628,4 +632,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0037-sudoku-solver) |
+## Simulation
+|  |
+| ------- |
+| [2596-check-knight-tour-configuration](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2596-check-knight-tour-configuration) |
 <!---LeetCode Topics End-->
