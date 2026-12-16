@@ -318,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0062-unique-paths](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0070-climbing-stairs) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0172-factorial-trailing-zeroes](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0172-factorial-trailing-zeroes) |
 | [0973-k-closest-points-to-origin](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0973-k-closest-points-to-origin) |
 | [2965-find-missing-and-repeated-values](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/2965-find-missing-and-repeated-values) |
 ## Linked List
