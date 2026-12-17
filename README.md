@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0049-group-anagrams) |
 | [0051-n-queens](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0051-n-queens) |
 | [0053-maximum-subarray](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0053-maximum-subarray) |
+| [0057-insert-interval](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0057-insert-interval) |
 | [0074-search-a-2d-matrix](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0078-subsets](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0078-subsets) |
 | [0084-largest-rectangle-in-histogram](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0084-largest-rectangle-in-histogram) |
