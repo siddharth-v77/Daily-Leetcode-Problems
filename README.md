@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
 | [0416-partition-equal-subset-sum](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0416-partition-equal-subset-sum) |
 | [0417-pacific-atlantic-water-flow](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0417-pacific-atlantic-water-flow) |
+| [0435-non-overlapping-intervals](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0518-coin-change-ii) |
 | [0621-task-scheduler](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0621-task-scheduler) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0242-valid-anagram) |
 | [0295-find-median-from-data-stream](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0347-top-k-frequent-elements) |
+| [0435-non-overlapping-intervals](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0621-task-scheduler) |
 | [0853-car-fleet](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0853-car-fleet) |
 | [0912-sort-an-array](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0912-sort-an-array) |
@@ -248,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0011-container-with-most-water) |
+| [0435-non-overlapping-intervals](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0621-task-scheduler](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0621-task-scheduler) |
 ## Dynamic Programming
 |  |
@@ -275,6 +278,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0322-coin-change](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0322-coin-change) |
 | [0329-longest-increasing-path-in-a-matrix](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0329-longest-increasing-path-in-a-matrix) |
 | [0416-partition-equal-subset-sum](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0416-partition-equal-subset-sum) |
+| [0435-non-overlapping-intervals](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0435-non-overlapping-intervals) |
 | [0494-target-sum](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0494-target-sum) |
 | [0518-coin-change-ii](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0518-coin-change-ii) |
 | [0647-palindromic-substrings](https://github.com/siddharth-v77/Daily-Leetcode-Problems/tree/master/0647-palindromic-substrings) |
